@@ -19,16 +19,13 @@ This dashboard provides a visual overview of student and course information. Use
 
 > Dashboard values change according to the filters selected. Interpret each visual using its displayed title and aggregation.
 
-## 🖥️ Dashboard Preview
-
-![Student Course Analytics Dashboard](student%20dashboard.png)
 
 ## 🗂️ Repository Structure
 
 ```text
 powerbi-student-course-analytics-dashboard/
 ├── README.md
-├── EX-1.pbix
+├── DASHBOARD.pbix
 ├── Student Personal Details.xlsx
 ├── student dashboard.png
 └── Student Course Details/
@@ -41,7 +38,7 @@ powerbi-student-course-analytics-dashboard/
 
 | File | Purpose |
 |---|---|
-| `EX-1.pbix` | Power BI report file |
+| `DASHBOARD.pbix` | Power BI report file |
 | `Student Personal Details.xlsx` | Student details workbook for 2021–2023 |
 | `SD-2021.txt` | Student course records for 2021 |
 | `SD-2022.txt` | Student course records for 2022 |
@@ -57,13 +54,7 @@ The provided data includes fields such as student name, age, contact details, ci
 - **Text files (TXT)** — yearly course records
 - **Data visualization** — charts, KPI cards, a gauge, a doughnut chart, and slicers
 
-## 🚀 How to Open the Project
 
-1. Download or clone this repository.
-2. Install and open **Microsoft Power BI Desktop**.
-3. Open `EX-1.pbix`.
-4. If Power BI reports a missing data source, update the source paths to match the files in this repository.
-5. Use the Year, City, and Course filters to explore the dashboard.
 
 ## 💼 Skills Demonstrated
 
@@ -82,12 +73,6 @@ The provided data includes fields such as student name, age, contact details, ci
 - Improve chart titles, labels, and accessibility.
 - Document key findings after validating the underlying data.
 
-## 👩‍💻 Author
-
-**Kalaiselvi M**  
-Information Technology Student | Aspiring Data Analyst
-
-- **GitHub:** https://github.com/kalaiselvimurugan1911-a11y
 
 ## 🔐 Data Privacy Notice
 
